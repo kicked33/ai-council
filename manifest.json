@@ -1,0 +1,16 @@
+{
+  "name": "AI Council",
+  "short_name": "AI Council",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101a19",
+  "theme_color": "#101a19",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

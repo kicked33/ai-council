@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Copy a prompt and open an assistant",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": ["prompt entry", "copy prompt", "open ChatGPT or Claude"],
+    "description": "Verifies a user can enter a prompt, copy it, and open an assistant destination.",
+    "steps": ["Enter a question in the prompt box", "Choose Copy prompt", "Choose Open Claude"],
+    "expected": "The prompt is copied and Claude opens in a new tab."
+  },
+  {
+    "name": "Compare two pasted responses",
+    "viewport": "desktop",
+    "covers": ["side-by-side response entry", "word counts", "local overlap comparison"],
+    "description": "Verifies both response areas accept text and the comparison displays word counts and shared terms.",
+    "steps": ["Paste a response into the ChatGPT panel", "Paste a response into the Claude panel", "Choose Compare answers"],
+    "expected": "An overlap snapshot appears with both word counts and any shared key terms."
+  },
+  {
+    "name": "Save and restore a Council session",
+    "viewport": "mobile",
+    "covers": ["save discussion to local archive", "restore archived prompt and replies", "browser-local persistence"],
+    "description": "Verifies a complete discussion can be saved to the device archive and restored into the Council Room.",
+    "steps": ["Enter a prompt and both AI replies", "Choose Save session", "Choose Restore on the saved discussion"],
+    "expected": "The archived discussion appears in Council Archives and its prompt and both replies return to the workspace."
+  },
+  {
+    "name": "Block incomplete comparisons and saves",
+    "viewport": "mobile",
+    "covers": ["empty response validation", "incomplete session validation", "mobile layout"],
+    "description": "Verifies comparison and archive saving require the necessary discussion content.",
+    "steps": ["Enter text in only one response panel", "Choose Compare answers", "Choose Save session"],
+    "expected": "The app displays validation notices and does not create an archived entry."
+  }
+]
